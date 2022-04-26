@@ -3,8 +3,8 @@ Das Ziel der DoD ist dabei:
 * Abstimmung zwischen Entwicklungsteam und dem Product Owner, wann nun eine User Story als tatsächlich fertig betrachtet werden kann.
 * Steigerung der Geschwindigkeit, mit der die Aufgaben ausgeführt werden können. (Anhand der Checkliste)
 
-Die DoD wird zu Beginn eines jeden Sprint in der Planungsbesprechung wiederholt. Außerdem wird die Definition of Done auf der Grundlage fortschreitender Erkenntnisse klarer.
-[Quelle: https://agilescrumgroup.de/definition-of-done/]
+Die DoD wird zu Beginn eines jeden Sprint in der Planungsbesprechung wiederholt. Außerdem wird die Definition of Done auf der Grundlage fortschreitender Erkenntnisse klarer. [[Quelle](https://agilescrumgroup.de/definition-of-done/)]
+
 
 ## Unsere Checkliste (DoD):
 * Alle Akzeptanzkriterien der jeweiligen User-Stories wurden Implementiert
