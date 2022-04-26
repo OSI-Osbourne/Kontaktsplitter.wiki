@@ -6,7 +6,7 @@ Das Ziel der DoD ist dabei:
 Die DoD wird zu Beginn eines jeden Sprint in der Planungsbesprechung wiederholt. Außerdem wird die Definition of Done auf der Grundlage fortschreitender Erkenntnisse klarer. [[Quelle](https://agilescrumgroup.de/definition-of-done/)]
 
 
-## Unsere Checkliste (DoD):
+## Unsere Checkliste (DoD)
 * Alle Akzeptanzkriterien der jeweiligen User-Stories wurden Implementiert
 * Die Implementierten Funktionen wurden auf Funktionalität getestet, anhand von Beispielhaften Daten überprüft und entsprechen den jeweiligen Erwartungen
 * Fehler/Issues, Bugs sowie anderweitige Probleme wurden überarbeitet/behoben und falls notwendig Dokumentiert sowie zusätzlich in der Projektgruppe besprochen
