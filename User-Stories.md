@@ -11,6 +11,9 @@ Legende:
 &check; -> Done ||
 &#88; -> Not Done
 
+Vollständige Excel-Datei mit den User-Stories:
+[Storyplanung_OO_v1.0_Test.xlsx](https://github.com/OSI-Osbourne/Kontaktsplitter/files/8564271/Storyplanung_OO_v1.0_Test.xlsx)
+
 # Story 1
 
 # Story 2
