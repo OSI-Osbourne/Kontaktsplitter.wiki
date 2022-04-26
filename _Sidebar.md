@@ -6,7 +6,7 @@
 * [Definition of Done](https://github.com/OSI-Osbourne/Kontaktsplitter/wiki/Definition-of-Done)
 * [Dokumentation und Tests]()
 
-# Wiki Last Updated: 26.04.2022
+### Wiki Last Updated: 26.04.2022
 
 # Infos
 * Team: OSI-Osbourne
