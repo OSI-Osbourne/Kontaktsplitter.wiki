@@ -4,9 +4,9 @@ In dieser Wiki finden sie jegliche Dokumentation zu diesem Projekt.
 Bei Fragen oder Anregungen wenden Sie sich bitte an eines der 3 unten aufgelisteten Teammitglieder.
 
 ## Team OSI-Osbourne Mitglieder:
-* Kevin, Schock (i19045@hb.dhbw-stuttgart.de)
-* Nico, Riedlinger (i19037@hb.dhbw-stuttgart.de)
-* Marius, Armbruster (i19002@hb.dhbw-stuttgart.de)
+* Kevin, Schock (kevin@osi-osbourne.de)
+* Nico, Riedlinger (nico@osi-osbourne.de)
+* Marius, Armbruster (marius@osi-osbourne.de)
 
 ## Weitere Informationen:
 * Projektzeitraum: 26.04.2022 bis einschließlich 14.05.2022
