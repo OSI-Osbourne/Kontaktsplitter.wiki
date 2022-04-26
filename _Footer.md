@@ -1,3 +1,3 @@
 Copyright by Team OSI-Osbourne
 
-Contact: 
+Contact: support@osi-osbourne.de
