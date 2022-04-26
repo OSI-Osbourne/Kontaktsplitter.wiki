@@ -9,7 +9,7 @@ Bei Fragen oder Anregungen wenden Sie sich bitte an eines der 3 unten aufgeliste
 * Marius, Armbruster (marius@osi-osbourne.de)
 
 ## Weitere Informationen:
-* Projektzeitraum: 26.04.2022 bis einschließlich 14.05.2022
+* Projektzeitraum: 26.04.2022 bis einschließlich 13.05.2022 Mitternacht
 * Programmiersprache: Python
 * Versionierungssystem: GitHub
 
