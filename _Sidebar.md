@@ -5,3 +5,10 @@
 * [User-Stories](https://github.com/OSI-Osbourne/Kontaktsplitter/wiki/User-Stories)
 * [Definition of Done](https://github.com/OSI-Osbourne/Kontaktsplitter/wiki/Definition-of-Done)
 * [Dokumentation und Tests]()
+
+# Wiki Last Updated: 26.04.2022
+
+# Infos
+* Team: OSI-Osbourne
+* Mitglieder: Kevin Schock, Nico Riedlinger, Marius Armbruster
+* Kontakt: support@osi-osbourne.de bzw. siehe Startseite
