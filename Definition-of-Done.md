@@ -7,4 +7,9 @@ Die DoD wird zu Beginn eines jeden Sprint in der Planungsbesprechung wiederholt.
 [Quelle: https://agilescrumgroup.de/definition-of-done/]
 
 ## Unsere Checkliste (DoD):
-* 
+* Alle Akzeptanzkriterien der jeweiligen User-Stories wurden Implementiert
+* Die Implementierten Funktionen wurden auf Funktionalität getestet, anhand von Beispielhaften Daten überprüft und entsprechen den jeweiligen Erwartungen
+* Fehler/Issues, Bugs sowie anderweitige Probleme wurden überarbeitet/behoben und falls notwendig Dokumentiert sowie zusätzlich in der Projektgruppe besprochen
+* Der geschriebene Code wurde mit genügend Aussagekraft kommentiert und zusätzlich in der [Software-Architektur](https://github.com/OSI-Osbourne/Kontaktsplitter/wiki/Projekt--und-Softwarearchitektur) festgehalten (bei Änderungen ggf. geupdatet)
+* Usability der Softwarerelease Version wurde getestet und manuell verifiziert
+* Release Notes zu der jeweiligen Version wurden erstellt und sind aktuell
