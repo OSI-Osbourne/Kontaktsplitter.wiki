@@ -669,7 +669,7 @@ Vollständige Excel-Datei mit den User-Stories sowie einer optisch besseren Dars
  <![endif]>
 </table>
 
-# Story Points Legende und Priorisierungsmaßstab
+# Zusätzliche Informationen (Skala und Priorisierungsmaßstab)
 ## Skala für Aufwandabschätzung
 | Story Points | Abschätzung |
 | ------------ | ----------- |
