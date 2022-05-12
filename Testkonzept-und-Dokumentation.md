@@ -1,6 +1,6 @@
 # Testkonzept und Dokumentation
 
-In diesem Teil der Wiki wird sowohl auf die Unit-Tests sowie dessen Ausführung, als auch auf die UI-Tests / Frontend-Test eingegangen.
+In diesem Teil der Wiki wird sowohl auf die Unit-Tests sowie deren Ausführung, als auch auf die UI-Tests / Frontend-Test eingegangen.
 
 ## CI/CD
 Die Unit-Test werden im Repository automatisch bei jedem neuen Push ausgeführt.
@@ -17,8 +17,8 @@ Die Unit-Tests werden wie bereits erwähnt automatisch bei jedem Commit automati
 Für die Tests wird dabei das Python Package unittest genutzt, was ein Unit testing framework inspiriert bei JUnit bietet.
 
 ## UI-Test / Frontend-Test
-
-
+Die Frontend-Tests stellen die Funktionalität der GUI in Zusammenarbeit mit den Controllern fest. Sie sind manuell durchzuführen, nicht automatisch.
+Für jeden Test ist neben der Durchführung ein erwarteter sowie ein tatsächlicher Ausgang zu definieren. Dabei muss die Durchführung und der erwartete Ausgang festgelegt werden bevor der Test ausgeführt wird. Ein Test gilt als erfolgreich, wenn der tatsächliche Ausgang dem erwarteten entspricht. In diesem Fall ist der Status auf "erfolgreich" zu setzen und der Test beendet.
 
 # Anhang: Dokumentation der Tests
 ## Unit-Tests
