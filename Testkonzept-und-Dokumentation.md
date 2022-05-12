@@ -37,3 +37,597 @@ Für die Tests wird dabei das Python Package unittest genutzt, was ein Unit test
 | Herr Dr.-Ing. Dr. rer. nat. Dr. h.c. mult. Paul Steffens      | Paul               | Steffens                   | -                     | männlich              | Herr              | Dr.-Ing. Dr. rer. nat. Dr. h.c. mult. | &check; |
 
 ## UI-Test / Frontend-Test
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6630242 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6530242 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7030242 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 1: Titelliste erweitern</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6930242 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6830242 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=61 style='height:45.75pt'>
+  <td height=61 class=xl6730242 width=96 style='height:45.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6830242 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Titel bearbeiten&quot; eine neue Zeile
+  mit Werten einfügen. Anschließend einen Namen eingeben und splitten.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6730242 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6830242 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neu eingefügter Titel wird erkannt und in das korrekte Textfeld
+  eingetragen.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6730242 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6830242 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neuer Titel steht im Textfeld eingetragen.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl66117 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl65117 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl70117 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 2: Titelliste speichern</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl69117 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl68117 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=61 style='height:45.75pt'>
+  <td height=61 class=xl67117 width=96 style='height:45.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl68117 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Titel bearbeiten&quot; eine neue Zeile
+  mit Werten einfügen. Anschließend speichern und die Anwendung neustarten.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl67117 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl68117 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neu eingefügter Titel bleibt nach dem Neustart erhalten und
+  steht in der Liste.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl67117 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl68117 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neuer Titel steht nach Neustart der Anwendung an gleicher
+  Position wie zuvor.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl661180 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl651180 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl701180 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 3: Männliche Anreden erweitern</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl691180 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl681180 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=61 style='height:45.75pt'>
+  <td height=61 class=xl671180 width=96 style='height:45.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl681180 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Männliche Anreden bearbeiten&quot; eine
+  neue Zeile mit Werten einfügen. Anschließend einen Namen mit männlicher
+  Anrede eingeben und splitten.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl671180 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl681180 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neu eingefügte Anrede wird erkannt und Geschlecht richtig
+  gesetzt.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl671180 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl681180 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Die Anrede der Eingabe wird erkannt und eingetragen. Außerdem
+  wird das korrekte Geschlecht gesetzt.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl662209 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl652209 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl702209 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 3: Männliche Anreden speichern</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl692209 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl682209 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=61 style='height:45.75pt'>
+  <td height=61 class=xl672209 width=96 style='height:45.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl682209 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Männliche Anreden bearbeiten&quot; eine
+  neue Zeile mit Werten einfügen. Anschließend speichern und die Anwendung
+  neustarten.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl672209 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl682209 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neu eingefügte Anrede bleibt nach dem Neustart erhalten und
+  steht in der Liste.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl672209 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl682209 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neue Anrede steht nach Neustart der Anwendung wieder in der
+  Liste männlicher Anreden.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl663184 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl653184 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl703184 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 5: Weibliche Anreden erweitern</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl693184 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl683184 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=61 style='height:45.75pt'>
+  <td height=61 class=xl673184 width=96 style='height:45.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl683184 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Weibliche Anreden bearbeiten&quot; eine
+  neue Zeile mit Werten einfügen. Anschließend einen Namen mit weiblicher
+  Anrede eingeben und splitten.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl673184 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl683184 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neu eingefügte Anrede wird erkannt und das Geschlecht richtig
+  gesetzt.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl673184 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl683184 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Die Anrede der Eingabe wird erkannt und eingetragen. Außerdem
+  wird das korrekte Geschlecht gesetzt.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6611778 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6511778 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7011778 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 6: Weibliche Anreden speichern</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6911778 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6811778 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=61 style='height:45.75pt'>
+  <td height=61 class=xl6711778 width=96 style='height:45.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6811778 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Weibliche Anreden bearbeiten&quot; eine
+  neue Zeile mit Werten einfügen. Anschließend speichern und die Anwendung
+  neustarten.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6711778 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6811778 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neu eingefügte Anrede bleibt nach dem Neustart erhalten und ist
+  in der Liste vorhanden.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6711778 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6811778 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Neue Anrede steht nach einem Neustart der Anwendung wieder in
+  der Liste weiblicher Anreden.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6612951 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6512951 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7012951 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 7: Eintrag in Titelliste bearbeiten</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6912951 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6812951 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6712951 width=96 style='height:30.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6812951 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Titel bearbeiten&quot; einen bestehenden
+  Eintrag abändern und speichern.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6712951 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6812951 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Der bearbeitete Eintrag wird im Hintergrund ohne Fehlermeldung
+  gespeichert.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6712951 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6812951 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Die Bearbeitung bleibt nach erneutem Öffnen des Dialogfensters
+  erhalten.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6613986 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6513986 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7013986 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 8: Eintrag in Männlicher
+  Anredenliste bearbeiten</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6913986 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6813986 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6713986 width=96 style='height:30.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6813986 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Männliche Anreden bearbeiten&quot; einen
+  bestehenden Eintrag abändern und speichern.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6713986 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6813986 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Der bearbeitete Eintrag wird im Hintergrund ohne Fehlermeldung
+  gespeichert.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6713986 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6813986 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Die Bearbeitung bleibt nach erneutem Öffnen des Dialogfensters
+  erhalten.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6617307 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6517307 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7017307 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 9: Eintrag in Weiblicher
+  Anredenliste bearbeiten</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6917307 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6817307 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6717307 width=96 style='height:30.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6817307 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Weibliche Anreden bearbeiten&quot; einen
+  bestehenden Eintrag abändern und speichern.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6717307 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6817307 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Der bearbeitete Eintrag wird im Hintergrund ohne Fehlermeldung
+  gespeichert.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6717307 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6817307 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Die Bearbeitung bleibt nach erneutem Öffnen des Dialogfensters
+  erhalten.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6619454 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6519454 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7019454 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 10: Eintrag in Titelliste löschen</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6919454 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6819454 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6719454 width=96 style='height:30.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6819454 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Titel bearbeiten&quot; einen bestehenden
+  Eintrag herauslöschen und speichern.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6719454 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6819454 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Der gelöschte Eintrag wird im Hintergrund ohne Fehlermeldung
+  entfernt.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6719454 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6819454 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Der gelöschte Eintrag ist nach erneutem Öffnen des
+  Dialogfensters nicht wieder vorhanden.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6620748 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6520748 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7020748 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 11: Eintrag in Männlicher
+  Anredenliste löschen</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6920748 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6820748 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6720748 width=96 style='height:30.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6820748 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Männliche Anreden bearbeiten&quot; einen
+  bestehenden Eintrag herauslöschen und speichern.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6720748 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6820748 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Der gelöschte Eintrag wird im Hintergrund ohne Fehlermeldung
+  entfernt.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6720748 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6820748 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Der gelöschte Eintrag ist nach erneutem Öffnen des
+  Dialogfensters nicht wieder vorhanden.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6622247 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6522247 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7022247 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 12: Eintrag in Weiblicher
+  Anredenliste löschen</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6922247 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6822247 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6722247 width=96 style='height:30.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6822247 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Im Dialogfenster &quot;Weibliche Anreden bearbeiten&quot; einen
+  bestehenden Eintrag herauslöschen und speichern.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6722247 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6822247 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Der gelöschte Eintrag wird im Hintergrund ohne Fehlermeldung
+  entfernt.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6722247 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6822247 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Der gelöschte Eintrag ist nach erneutem Öffnen des
+  Dialogfensters nicht wieder vorhanden.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6623364 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6523364 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7023364 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 13: Textfelder manuell bearbeiten</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6923364 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6823364 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6723364 width=96 style='height:30.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6823364 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Inhalt eines oder mehrerer Textfelder der Namensteile manuell
+  bearbeiten und eine Briefanrede generieren.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6723364 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6823364 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Die Briefanrede wird mit den geänderten Werten generiert.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6723364 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6823364 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Die generierte Briefanrede enthält alle Namensteile, inklusive
+  der manuell geänderten.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=465 style='border-collapse:
+ collapse;table-layout:fixed;width:349pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col class=xl6624196 width=369 style='mso-width-source:userset;mso-width-alt:
+ 13494;width:277pt'>
+ <tr class=xl6524196 height=60 style='mso-height-source:userset;height:45.0pt'>
+  <td colspan=2 height=60 class=xl7024196 width=465 style='border-right:1.0pt solid #CCCCCC;
+  height:45.0pt;width:349pt'>Frontend Test 14: Briefanrede in verschiedenen
+  Sprachen generieren</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl6924196 width=96 style='height:15.75pt;width:72pt'>Status:</td>
+  <td class=xl6824196 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Erfolgreich</td>
+ </tr>
+ <tr height=61 style='height:45.75pt'>
+  <td height=61 class=xl6724196 width=96 style='height:45.75pt;width:72pt'>Durchführung:</td>
+  <td class=xl6824196 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Briefanrede basierend auf gesplittenen Namen in verschiedenen
+  Sprachen generieren ohne Eingabe abzuändern.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6724196 width=96 style='height:30.75pt;width:72pt'>Erwarteter
+  Ausgang:</td>
+  <td class=xl6824196 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Die Briefanrede wird in der jeweils ausgewählten Sprache
+  dynamisch abgeändert generiert.</td>
+ </tr>
+ <tr height=41 style='height:30.75pt'>
+  <td height=41 class=xl6724196 width=96 style='height:30.75pt;width:72pt'>Tatsächlicher
+  Ausgang:</td>
+  <td class=xl6824196 width=369 style='border-top:none;border-left:none;
+  width:277pt'>Briefanrede wird bei gleicher Eingabe in unterschiedlichen
+  Sprachen generiert.</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=369 style='width:277pt'></td>
+ </tr>
+ <![endif]>
+</table>
