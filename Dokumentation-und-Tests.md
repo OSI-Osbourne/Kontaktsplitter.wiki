@@ -1,5 +1,0 @@
-# Dokumentation & Tests
-
-## Dokumentation
-
-## Tests
