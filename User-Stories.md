@@ -1,11 +1,11 @@
 # Tabellarische Auflistung:
 |Story|Titel|Prio|Points|Status|
 |-----|-----|-----|-----|------|
-|1    |  Anrede in Bestandteile zerlegen|  3|  2| &#88;|
-|2    |  Anredeinformationen manuell pflegen|  2|  2| &#88;|
-|3    |  Pflege von Titeln|  2|  5| &#88;|
-|4    |  Generierung von standardisierter Briefanrede|  3|  3| &#88;|
-|5    |  Muster für standardisierte Briefanrede|  4|  3| &#88;|
+|1    |  Anrede in Bestandteile zerlegen|  3|  2| &check;|
+|2    |  Anredeinformationen manuell pflegen|  2|  2| &check;|
+|3    |  Pflege von Titeln|  2|  5| &check;|
+|4    |  Generierung von standardisierter Briefanrede|  3|  3| &check;|
+|5    |  Muster für standardisierte Briefanrede|  4|  3| &check;|
 
 Legende:  
 &check; -> Done ||
