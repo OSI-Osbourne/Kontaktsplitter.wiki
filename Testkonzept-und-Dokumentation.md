@@ -12,7 +12,12 @@ Jegliche Tests, die durch Commits ausgelöst werden, lassen sich zusätzlich hie
 
 ## Unit-Test
 
+Unit Tests sind sogenannte White Box Tests, das heißt das "Innere" des getesteten Codes ist bekannt und wird gezielt getestet. Deshalb ist auch jeder Entwickler für Unit Tests seines eigenen Codes verantwortlich. Es sollen möglichst alle nichttriviale Methoden und Funktionalitäten jeder Klasse getestet werden. 
+Die Unit-Tests werden wie bereits erwähnt automatisch bei jedem Commit automatisch ausgeführt.
+Für die Tests wird dabei das Python Package unittest genutzt, was ein Unit testing framework inspiriert bei JUnit bietet.
+
 ## UI-Test / Frontend-Test
+
 
 
 # Anhang: Dokumentation der Tests
