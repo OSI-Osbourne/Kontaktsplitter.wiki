@@ -17,6 +17,18 @@ Jegliche Tests, die durch Commits ausgelöst werden, lassen sich zusätzlich hie
 
 # Anhang: Dokumentation der Tests
 ## Unit-Tests
-
+| Eingabe                                                       | Vorname (erwartet) | Nachname (erwartet)        | Name_Extra (erwartet) | Geschlecht (erwartet) | Anrede (erwartet) | Titel (erwartet)                      | Status  |
+|---------------------------------------------------------------|--------------------|----------------------------|-----------------------|-----------------------|-------------------|---------------------------------------|---------|
+| Frau Sandra Berger                                            | Sandra             | Berger                     | -                     | weiblich              | Frau              | None                                  | &check; |
+| Herr Dr. Sandro Gutmensch                                     | Sandro             | Gutmensch                  | -                     | männlich              | Herr              | Dr.                                   | &check; |
+| Professor Heinreich Freiherr vom Wald                         | Heinreich          | Wald                       | Freiherr vom          | -                     | -                 | Professor                             | &check; |
+| Mrs. Doreen Faber                                             | Doreen             | Faber                      | -                     | weiblich              | Mrs.              | -                                     | &check; |
+| Mme. Charlotte Noir                                           | Charlotte          | Noir                       | -                     | weiblich              | Mme.              | -                                     | &check; |
+| Estobar y Gonzales                                            | y                  | Gonzales                   | -                     | -                     | -                 | -                                     | &check; |
+| Frau Prof. Dr. rer. nat. Maria von Leuthäuser-Schnarrenberger | Maria              | Leuthäuser-Schnarrenberger | von                   | weiblich              | Frau              | Prof. Dr. rer. nat.                   | &check; |
+| Herr Dipl. Ing. Max von Müller                                | Max                | Müller                     | von                   | männlich              | Herr              | Dipl. Ing.                            | &check; |
+| Dr. Russwurm, Winfried                                        | Winfried           | Russwurm                   | -                     | -                     | -                 | Dr.                                   | &check; |
+| Dr. von Russwurm, Winfried                                    | Winfried           | Russwurm                   | von                   | -                     | -                 | Dr.                                   | &check; |
+| Herr Dr.-Ing. Dr. rer. nat. Dr. h.c. mult. Paul Steffens      | Paul               | Steffens                   | -                     | männlich              | Herr              | Dr.-Ing. Dr. rer. nat. Dr. h.c. mult. | &check; |
 
 ## UI-Test / Frontend-Test
